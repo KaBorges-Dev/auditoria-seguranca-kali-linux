@@ -91,4 +91,4 @@ As evidências apresentadas neste repositório representam as etapas desenvolvid
 
 **Autor:** Kaua Borges
 
-![Configuração da rede](./images/01-rede-e-ftp/1-configuracao-rede.png)
+![Configuração da rede](./images/1-rede-e-ftp/1-configuração-rede.png)
