@@ -90,3 +90,5 @@ As evidências apresentadas neste repositório representam as etapas desenvolvid
 **Curso DIO:** Santander - Cibersegurança do Zero a prática
 
 **Autor:** Kaua Borges
+
+![Configuração da rede](images/01-rede-e-ftp/1-configuracao-rede.png)
