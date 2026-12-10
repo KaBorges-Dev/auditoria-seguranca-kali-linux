@@ -87,8 +87,6 @@ As evidências apresentadas neste repositório representam as etapas desenvolvid
 
 ---
 
-**Curso:** Cibersegurança DIO
-
-**Patrocínio:** Santander
+**Curso DIO:** Santander - Cibersegurança do Zero a prática
 
 **Autor:** Kaua Borges
