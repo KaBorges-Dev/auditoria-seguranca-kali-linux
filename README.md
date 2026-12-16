@@ -33,7 +33,7 @@ Durante o desenvolvimento, utilizei o Kali Linux como máquina de auditoria e o 
 
 ## Etapas do projeto
 
-### 1. Configuração de rede e reconhecimento
+
 
 Nesta etapa, configurei a comunicação entre as duas máquinas virtuais, identifiquei seus endereços IP e realizei testes de conectividade.
 
