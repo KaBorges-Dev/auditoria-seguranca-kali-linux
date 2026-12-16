@@ -20,7 +20,7 @@ Durante o desenvolvimento, utilizei o Kali Linux como máquina de auditoria e o 
 - Conhecer ferramentas de auditoria, como Nmap e Medusa.
 - Documentar os procedimentos e resultados obtidos.
 
-## Ambiente utilizado
+
 
 | Componente | Descrição |
 |---|---|
