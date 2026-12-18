@@ -86,5 +86,5 @@ Todas as atividades foram realizadas em ambiente virtual de laboratório, com m�
 As evidências apresentadas neste repositório representam as etapas desenvolvidas durante o projeto.
 
 ---
-o
+
 **Curso DIO:** Santander - Cibersegurança do Zero a prática
