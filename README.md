@@ -79,7 +79,6 @@ Também pude compreender melhor o funcionamento de serviços como FTP e SMB, al�
 
 Outro aprendizado importante foi a documentação das atividades, organização das evidências e utilização do GitHub como portfólio técnico.
 
-## Observações
 
 Todas as atividades foram realizadas em ambiente virtual de laboratório, com máquinas configuradas para fins educacionais.
 
