@@ -7,7 +7,7 @@ Esta pasta reúne as evidências da primeira etapa do projeto, realizada em um l
 ### 01 — Configuração da rede
 
 Registro da configuração de rede das máquinas virtuais, preparando a comunicação entre o Kali Linux e a Metasploitable 2.
-
+<img src="./images/images/03-analise-vulnerabilidades-agent-original.png" width="650">
 ![Configuração da rede](./1-configura%23U00e7%23U00e3o-rede.png)
 
 ### 02 — Identificação dos endereços IP
