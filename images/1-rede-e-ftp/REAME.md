@@ -60,25 +60,73 @@ Captura de tela
 
 ### 04 — Reconhecimento de portas e serviços
 
-Uso do Nmap para observar portas disponíveis e identificar serviços em execução na máquina de testes.
+O que foi realizado:
+
+Foi utilizada a ferramenta Nmap, com a opção -sV, para analisar portas específicas da máquina Metasploitable 2 e identificar os serviços associados a elas.
+
+Objetivo:
+
+Verificar quais portas estavam abertas na máquina alvo e obter informações sobre os serviços disponíveis, contribuindo para o reconhecimento inicial do ambiente.
+
+Resultado:
+
+A análise permitiu identificar portas abertas e obter informações sobre os serviços em execução, fornecendo dados importantes para as próximas etapas da auditoria de segurança.
+
+Captura de tela
 
 ![Reconhecimento de portas](./4-reconhecimento-portas.png)
 
 ### 05 — Preparação de wordlists
 
-Preparação de listas de usuários e senhas para a atividade educacional de avaliação de autenticação no serviço FTP.
+O que foi realizado:
+
+Foram utilizados comandos no Kali Linux para criar listas de possíveis nomes de usuários e senhas (wordlists), destinadas ao estudo de mecanismos de autenticação no ambiente de laboratório.
+
+Objetivo:
+
+Compreender como as wordlists são organizadas e utilizadas em atividades controladas de auditoria, permitindo estudar a importância de políticas de senhas seguras.
+
+Resultado:
+
+Foram criadas listas de possíveis usuários e senhas para fins educacionais, servindo como material de apoio para a análise da segurança dos mecanismos de autenticação.
+
+Captura de tela
 
 ![Preparação de wordlists](./5-wordlist-auditoria.png)
 
 ### 06 — Resultado da auditoria FTP
 
-Registro do resultado da avaliação controlada de autenticação, que demonstrou a aceitação de credenciais previsíveis pelo serviço do laboratório.
+O que foi realizado:
+
+Foi realizada uma atividade de auditoria de autenticação utilizando a ferramenta Medusa e as wordlists preparadas anteriormente. Durante a análise, foi identificada uma combinação de usuário e senha que permitiu o acesso ao serviço FTP da máquina Metasploitable 2.
+
+Objetivo:
+
+Avaliar a segurança do mecanismo de autenticação FTP e demonstrar os riscos associados ao uso de credenciais vulneráveis ou previsíveis.
+
+Resultado:
+
+A auditoria identificou credenciais válidas para o acesso FTP no ambiente de laboratório. Esse resultado demonstrou a importância de utilizar senhas fortes, evitar credenciais previsíveis e aplicar medidas de proteção contra tentativas automatizadas de autenticação.
+
+Captura de tela
 
 ![Resultado da auditoria FTP](./6-resultado-auditoria.png)
 
 ### 07 — Conexão FTP
 
-Evidência da conexão ao serviço FTP após a validação das credenciais no ambiente de testes.
+O que foi realizado:
+
+Após a identificação das credenciais durante a auditoria, foi utilizado o cliente FTP do Kali Linux para estabelecer uma conexão com o serviço FTP da máquina Metasploitable 2.
+
+Objetivo:
+
+Verificar se as credenciais identificadas eram válidas e avaliar o acesso disponibilizado pelo serviço FTP no ambiente de laboratório.
+
+Resultado:
+
+A conexão foi estabelecida com sucesso, confirmando que as credenciais identificadas anteriormente permitiam a autenticação no serviço FTP. Com isso, foi possível acessar o diretório disponibilizado pelo servidor.
+
+Captura de tela
 
 ![Conexão FTP](./7-conexao.png)
 
