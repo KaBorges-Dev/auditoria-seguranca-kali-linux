@@ -6,7 +6,19 @@ Esta pasta reúne as evidências da primeira etapa do projeto, realizada em um l
 
 ### 01 — Configuração da rede
 
-Registro da configuração de rede das máquinas virtuais, preparando a comunicação entre o Kali Linux e a Metasploitable 2.
+O que foi realizado:
+
+Configuração dos adaptadores de rede das máquinas virtuais Kali Linux e Metasploitable 2 utilizando o modo Host-only no VirtualBox.
+
+Objetivo:
+
+Permitir a comunicação entre as máquinas em um ambiente isolado.
+
+Resultado:
+
+As duas máquinas ficaram preparadas para os testes de conectividade e auditoria.
+
+Captura de tela
 
 ![Configuração da rede](./1-configuração-rede.png)
 
